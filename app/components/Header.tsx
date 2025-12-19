@@ -8,7 +8,7 @@ export default function Header() {
         <div className="flex items-center gap-2">
           <Link href="/" className="flex items-center space-x-2">
             <Image
-              src="/images/iswu.png"
+              src="/images/iswu_logo.png"
               alt="It Starts With Us Logo"
               width={160}
               height={160}
