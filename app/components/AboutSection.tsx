@@ -4,15 +4,15 @@ export default function AboutSection() {
   const founders = [
     {
       name: "Ethan Edouard",
-      title: "Co-Founder & Executive Director",
+      title: "Founder & Executive Director",
       bio: "Passionate about creating meaningful change through community engagement and educational empowerment.",
-      image: "/images/founder1.jpg"
+      image: "/images/team/ethan_edouard.jpg"
     },
     {
       name: "Joshua Manigault", 
-      title: "Co-Founder & Technical Director",
+      title: "Technical Director",
       bio: "Dedicated to building innovative solutions that connect students with impactful volunteer opportunities.",
-      image: "/images/founder2.jpg"
+      image: "/images/team/joshua_manigault.png"
     }
   ];
 
